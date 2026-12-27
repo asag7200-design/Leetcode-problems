@@ -19,6 +19,7 @@ Contains topicwise list of solved problems.
 | [0007-reverse-integer](https://github.com/asag7200-design/Leetcode-problems/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/asag7200-design/Leetcode-problems/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/asag7200-design/Leetcode-problems/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/asag7200-design/Leetcode-problems/tree/main/0029-divide-two-integers/) | Medium |
 | [0066-plus-one](https://github.com/asag7200-design/Leetcode-problems/tree/main/0066-plus-one/) | Easy |
 | [0224-basic-calculator](https://github.com/asag7200-design/Leetcode-problems/tree/main/0224-basic-calculator/) | Hard |
 | [0258-add-digits](https://github.com/asag7200-design/Leetcode-problems/tree/main/0258-add-digits/) | Easy |
@@ -103,6 +104,7 @@ Contains topicwise list of solved problems.
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/asag7200-design/Leetcode-problems/tree/main/0029-divide-two-integers/) | Medium |
 | [0342-power-of-four](https://github.com/asag7200-design/Leetcode-problems/tree/main/0342-power-of-four/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
